@@ -1,0 +1,12 @@
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("img/hero.jpg") center/cover no-repeat;
+  height: 100vh;
+}
+
+.project-img {
+  height: 250px; /* semua foto tingginya sama */
+  width: 100%; /* lebar full kolom */
+  object-fit: cover; /* isi penuh tanpa gepeng */
+  margin-bottom: 25px;
+}
